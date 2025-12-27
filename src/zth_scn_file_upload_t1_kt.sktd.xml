@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SKTD" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <KTD_OBJECT>
+    <NAME>ZTH_SCN_FILE_UPLOAD_T1_KT</NAME>
+    <TYPE>GENERAL_TEXT</TYPE>
+    <SOURCE_CONTENT_TYPE>02</SOURCE_CONTENT_TYPE>
+    <REF_OBJ_TYPE>DEVC</REF_OBJ_TYPE>
+    <REF_OBJ_NAME>ZTH_SCN_FILE_UPLOAD_T1</REF_OBJ_NAME>
+    <ABAP_LANGUAGE_VERSION>X</ABAP_LANGUAGE_VERSION>
+    <CONTENT>
+     <item>
+      <NAME>ZTH_SCN_FILE_UPLOAD_T1_KT</NAME>
+      <LANGU>E</LANGU>
+      <COMPONENT_UUID>9gd0V3VeH9C29K7yE6P1dg==</COMPONENT_UUID>
+      <SOURCE_CONTENT>U291cmNlIDogPGh0dHBzOi8vY29tbXVuaXR5LnNhcC5jb20vdDUvYWJhcC1ibG9nLXBvc3RzL3Jh
+cC1leGNlbC11cGxvYWQtYW5kLWRvd25sb2FkLWV4Y2VsLXVzaW5nLXJhcC1vbmx5L2JhLXAvMTQy
+NDc5Nzk+</SOURCE_CONTENT>
+     </item>
+    </CONTENT>
+   </KTD_OBJECT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,5 @@
+@EndUserText.label: 'SD for ZC_TH_USER'
+define service ZSD_TH_USER {
+  expose ZC_th_USER     as user;
+  expose ZC_th_USER_DEV as user_dev;
+}
